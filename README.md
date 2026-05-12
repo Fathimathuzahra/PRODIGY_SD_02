@@ -46,11 +46,9 @@ A full-stack guessing game built using:
 
 
 
-\# 📸 Screenshot
+# 📸 Screenshot
 
-
-
-!\[Game Screenshot](Prodigy\_image2.png)
+![App Screenshot](Prodigy_image2.png)
 
 
 
