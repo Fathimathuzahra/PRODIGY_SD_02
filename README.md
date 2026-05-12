@@ -50,7 +50,19 @@ A full-stack guessing game built using:
 
 
 
-!\[Game Screenshot](Prodigy\_image2.png)
+!\[App Screenshot](Prodigy\_image2.png)
+
+
+
+
+
+
+
+\# 📸 Screenshot
+
+
+
+!\[App Screenshot](Prodigy\_image2\_1.png)
 
 
 
