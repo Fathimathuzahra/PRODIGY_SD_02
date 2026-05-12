@@ -46,6 +46,7 @@ A full-stack guessing game built using:
 
 
 
+<<<<<<< HEAD
 \# 📸 Screenshot
 
 
@@ -63,10 +64,17 @@ A full-stack guessing game built using:
 
 
 !\[App Screenshot](Prodigy\_image2\_1.png)
+=======
+# 📸 Screenshot
+
+![App Screenshot](Prodigy_image2.png)
+>>>>>>> b6afb01a53ae51afce933f7c335d26bcc704e610
 
 
 
+# 📸 Screenshot
 
+![App Screenshot](Prodigy_image2_1.png)
 
 \# ▶️ Run Project
 
