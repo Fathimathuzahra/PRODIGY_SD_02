@@ -52,7 +52,9 @@ A full-stack guessing game built using:
 
 
 
+# 📸 Screenshot
 
+![App Screenshot](Prodigy_image2_1.png)
 
 \# ▶️ Run Project
 
